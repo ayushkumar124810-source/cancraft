@@ -1,0 +1,395 @@
+{
+  "repo_url": "https://github.com/clawnify/OpenDesign",
+  "token": null,
+  "config": {
+    "baseMs": 60,
+    "typoRate": 0.08,
+    "naturalPauses": true,
+    "backspace": true,
+    "thinkingPauses": true,
+    "variableRhythm": true
+  },
+  "files": [
+    {
+      "path": ".env.example",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/.env.example",
+      "done": true,
+      "chars_done": 20
+    },
+    {
+      "path": ".gitignore",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/.gitignore",
+      "done": true,
+      "chars_done": 120
+    },
+    {
+      "path": "package.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/package.json",
+      "done": true,
+      "chars_done": 1980
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/README.md",
+      "done": true,
+      "chars_done": 12700
+    },
+    {
+      "path": "tsconfig.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/tsconfig.json",
+      "done": true,
+      "chars_done": 480
+    },
+    {
+      "path": "agent.md",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/agent.md",
+      "done": true,
+      "chars_done": 5780
+    },
+    {
+      "path": "clawnify.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/clawnify.json",
+      "done": true,
+      "chars_done": 1640
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/index.html",
+      "done": true,
+      "chars_done": 300
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/LICENSE",
+      "done": true,
+      "chars_done": 1060
+    },
+    {
+      "path": "manifest.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/manifest.json",
+      "done": true,
+      "chars_done": 1400
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/pnpm-lock.yaml",
+      "done": false,
+      "chars_done": 7720
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/pnpm-workspace.yaml",
+      "done": false
+    },
+    {
+      "path": "schema.sql",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/schema.sql",
+      "done": false
+    },
+    {
+      "path": "vite.config.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/vite.config.ts",
+      "done": false
+    },
+    {
+      "path": "wrangler.toml",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/wrangler.toml",
+      "done": false
+    },
+    {
+      "path": ".github/workflows/sync-branches.yml",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/.github/workflows/sync-branches.yml",
+      "done": false
+    },
+    {
+      "path": ".wrangler/cache/cf.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/.wrangler/cache/cf.json",
+      "done": false
+    },
+    {
+      "path": "demo/seed.sql",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/demo/seed.sql",
+      "done": false
+    },
+    {
+      "path": "demo/shots.json",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/demo/shots.json",
+      "done": false
+    },
+    {
+      "path": "scripts/build-render.mjs",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/scripts/build-render.mjs",
+      "done": false
+    },
+    {
+      "path": "src/client/api.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/api.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/app.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/app.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/brand-kit-panel.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/brand-kit-panel.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/canvas-area.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/canvas-area.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/canvas-preview.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/canvas-preview.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/design-list.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/design-list.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/editor.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/editor.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/font-picker.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/font-picker.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/home.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/home.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/left-sidebar.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/left-sidebar.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/page-canvas.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/page-canvas.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/pages-bar.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/pages-bar.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/right-sidebar.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/right-sidebar.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/template-card.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/template-card.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/toolbar.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/toolbar.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/components/upload-gallery.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/components/upload-gallery.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/context.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/context.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/fonts.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/fonts.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/hooks/use-brand-kits.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/hooks/use-brand-kits.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/hooks/use-canvas.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/hooks/use-canvas.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/hooks/use-collaborative-pages.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/hooks/use-collaborative-pages.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/hooks/use-designs.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/hooks/use-designs.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/hooks/use-router.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/hooks/use-router.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/brand.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/brand.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/canvas-clipboard.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/canvas-clipboard.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/design-canvas.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/design-canvas.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/drag-previews.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/drag-previews.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/drag-scroll.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/drag-scroll.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/export.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/export.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/fit-text.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/fit-text.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/jspdf-optional.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/jspdf-optional.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/kit-transfer.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/kit-transfer.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/lib/page-drag.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/lib/page-drag.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/main.tsx",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/main.tsx",
+      "done": false
+    },
+    {
+      "path": "src/client/render-page.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/render-page.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/resize.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/resize.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/styles.css",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/styles.css",
+      "done": false
+    },
+    {
+      "path": "src/client/types.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/types.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/db.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/db.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/fields.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/fields.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/index.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/index.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/render-design.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/render-design.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/rich-text.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/rich-text.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/seed-templates.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/seed-templates.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/uploads.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/uploads.ts",
+      "done": false
+    },
+    {
+      "path": "src/shared/canvas-merge.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/shared/canvas-merge.ts",
+      "done": false
+    },
+    {
+      "path": "src/shared/page-background.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/shared/page-background.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/collaborative-pages.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/collaborative-pages.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/drag-previews.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/drag-previews.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/client/fonts.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/client/fonts.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/fields.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/fields.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/server/uploads.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/server/uploads.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/shared/canvas-merge.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/shared/canvas-merge.test.ts",
+      "done": false
+    },
+    {
+      "path": "src/shared/page-background.test.ts",
+      "url": "https://raw.githubusercontent.com/clawnify/OpenDesign/main/src/shared/page-background.test.ts",
+      "done": false
+    }
+  ]
+}
